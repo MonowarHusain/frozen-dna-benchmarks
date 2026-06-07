@@ -1,10 +1,17 @@
+# Core Data & Visualization (From your previous environment)
 pandas==2.0.3
 numpy==1.24.3
 matplotlib==3.7.1
 seaborn==0.12.2
-scikit-learn==1.2.2
 scipy==1.10.1
-python-Levenshtein==0.21.1
-cuml-cu12==24.4.0  # For GPU Accelerated Clustering
-cudf-cu12==24.4.0  # For GPU Accelerated Dataframes
-gdown==4.7.1       # For Google Drive data fetching
+scikit-learn==1.2.2
+
+# New Machine Learning & Deep Learning additions
+lightgbm>=3.3.0
+torch>=2.0.0
+transformers>=4.30.0
+
+# Datasets & Utilities
+genomic-benchmarks>=0.0.9
+tqdm>=4.64.0
+gdown==4.7.1
