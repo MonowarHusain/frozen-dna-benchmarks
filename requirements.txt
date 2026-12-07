@@ -1,17 +1,26 @@
-# Core Data & Visualization (From your previous environment)
-pandas==2.0.3
-numpy==1.24.3
-matplotlib==3.7.1
-seaborn==0.12.2
-scipy==1.10.1
-scikit-learn==1.2.2
+# Core Data & Visualization
+pandas>=2.0.3
+numpy>=1.24.3
+matplotlib>=3.7.1
+seaborn>=0.12.2
+scipy>=1.10.1
+scikit-learn>=1.2.2
 
-# New Machine Learning & Deep Learning additions
+# Gradient Boosting & Tabular ML
 lightgbm>=3.3.0
+xgboost>=2.0.0
+catboost>=1.2.0
+
+# Dimensionality Reduction & String Distance
+umap-learn>=0.5.5
+python-Levenshtein>=0.21.0
+
+# Deep Learning & Foundation Models
 torch>=2.0.0
 transformers>=4.30.0
+accelerate>=0.26.0
 
 # Datasets & Utilities
 genomic-benchmarks>=0.0.9
 tqdm>=4.64.0
-gdown==4.7.1
+gdown>=4.7.1

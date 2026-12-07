@@ -1,0 +1,4 @@
+Clustering Architecture,Mathematical Paradigm,ARI Score
+K-Means,Centroid-based,0.0749
+Gaussian Mixture (GMM),Probabilistic Density,0.0508
+Agglomerative (Ward),Connectivity-based,0.0428
